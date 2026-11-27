@@ -192,7 +192,7 @@ li{
 /* hero */
 .main-background{
     height: 90vh;
-    background: url(../images/main_background.jpg) center/cover;
+    background: url(main_background.jpg) center/cover;
     position: relative;
 }
 .text-center{
@@ -401,7 +401,7 @@ li{
     left: 0;
     z-index: 1;
     border-radius: 12px;
-    background: url(../images/trend1-hover.jpg) center/cover;
+    background: url(trend1-hover.jpg) center/cover;
     backface-visibility: hidden;
     transform: rotateX(180deg);
     transition: 1s;
@@ -409,24 +409,24 @@ li{
 .product-trend > div:hover::after{
     transform: rotateX(0);
 }
-.section-two .product-trend > div:nth-child(2)::after{ background-image: url(../images/trend2-hover.jpg); }
-.section-two .product-trend > div:nth-child(3)::after{ background-image: url(../images/trend3-hover.jpg); }
-.section-two .product-trend > div:nth-child(4)::after{ background-image: url(../images/trend4-hover.jpg); }
-.section-two .product-trend > div:nth-child(1)::after{ background-image: url(../images/trend1-hover.jpg); }
+.section-two .product-trend > div:nth-child(2)::after{ background-image: url(trend2-hover.jpg); }
+.section-two .product-trend > div:nth-child(3)::after{ background-image: url(trend3-hover.jpg); }
+.section-two .product-trend > div:nth-child(4)::after{ background-image: url(trend4-hover.jpg); }
+.section-two .product-trend > div:nth-child(1)::after{ background-image: url(trend1-hover.jpg); }
 
 /* you may like: slide from left */
 .like-area .product-trend > div{
     overflow: hidden;
 }
 .like-area .product-trend > div::after{
-    background-image: url(../images/like1-hover.jpg);
+    background-image: url(like1-hover.jpg);
     transform: translateX(-100%);
     opacity: 0;
     visibility: hidden;
 }
-.like-area .product-trend > div:nth-child(2)::after{ background-image: url(../images/like2-hover.jpg); }
-.like-area .product-trend > div:nth-child(3)::after{ background-image: url(../images/like3-hover.jpg); }
-.like-area .product-trend > div:nth-child(4)::after{ background-image: url(../images/like4-hover.jpg); }
+.like-area .product-trend > div:nth-child(2)::after{ background-image: url(like2-hover.jpg); }
+.like-area .product-trend > div:nth-child(3)::after{ background-image: url(like3-hover.jpg); }
+.like-area .product-trend > div:nth-child(4)::after{ background-image: url(like4-hover.jpg); }
 .like-area .product-trend > div:hover::after{
     transform: translateX(0);
     opacity: 1;
